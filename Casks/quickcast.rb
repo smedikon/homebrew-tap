@@ -1,6 +1,6 @@
 cask "quickcast" do
-  version "1.2.2"
-  sha256 "bb5194f72205a02504310210bb727f6228172ebb5547d5c315cce395780f87f2"
+  version "1.2.3"
+  sha256 "3876d99c59c68582c74af60796a1cc6c56dae237d6cd773e2c7ca31b4cf2646d"
 
   url "https://github.com/smedikon/QuickCast/releases/download/v#{version}/QuickCast-#{version}-universal.dmg"
   name "QuickCast"
@@ -15,7 +15,6 @@ cask "quickcast" do
   depends_on macos: :ventura
 
   app "QuickCast.app"
-
 
   postflight_steps do
     run "/usr/bin/xattr",
