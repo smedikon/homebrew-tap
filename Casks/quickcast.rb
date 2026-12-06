@@ -16,7 +16,6 @@ cask "quickcast" do
 
   app "QuickCast.app"
 
-  uninstall quit: "com.quickcast.mac"
 
   postflight_steps do
     run "/usr/bin/xattr",
