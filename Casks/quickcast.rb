@@ -1,8 +1,8 @@
 cask "quickcast" do
-  version "1.2.1"
-  sha256 "f80684a07b289e88edfcd72258c00652c4cdeffd38849485e0a277b9bc6b4a03"
+  version "1.2.2"
+  sha256 "bb5194f72205a02504310210bb727f6228172ebb5547d5c315cce395780f87f2"
 
-  url "https://github.com/smedikon/QuickCast/releases/latest/download/QuickCast-#{version}-universal.dmg"
+  url "https://github.com/smedikon/QuickCast/releases/download/v#{version}/QuickCast-#{version}-universal.dmg"
   name "QuickCast"
   desc "Local screen and camera recorder with built-in MP4 and GIF editor"
   homepage "https://smedikon.github.io/QuickCast/"
@@ -15,6 +15,8 @@ cask "quickcast" do
   depends_on macos: :ventura
 
   app "QuickCast.app"
+
+  uninstall quit: "com.quickcast.mac"
 
   postflight_steps do
     run "/usr/bin/xattr",
