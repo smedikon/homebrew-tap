@@ -1,6 +1,6 @@
 # Homebrew Tap for QuickCast
 
-Official Homebrew Cask tap for [QuickCast for macOS](https://github.com/smedikon/QuickCast_Mac) — a free, 100% local screen & camera recorder with a built-in non-destructive MP4/GIF editor.
+Official Homebrew Cask tap for [QuickCast](https://github.com/smedikon/QuickCast) (macOS 13+ Universal cask; unified macOS & Windows repository) — a free, 100% local screen & camera recorder with a built-in non-destructive MP4/GIF editor.
 
 ## Install
 
