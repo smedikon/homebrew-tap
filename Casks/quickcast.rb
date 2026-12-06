@@ -1,6 +1,6 @@
 cask "quickcast" do
-  version "1.2.0"
-  sha256 "9c25a35e1d4401042c10664f7706c84fbb30485ca95ee80e1c61c63dcbb01990"
+  version "1.2.1"
+  sha256 "f80684a07b289e88edfcd72258c00652c4cdeffd38849485e0a277b9bc6b4a03"
 
   url "https://github.com/smedikon/QuickCast/releases/latest/download/QuickCast-#{version}-universal.dmg"
   name "QuickCast"
