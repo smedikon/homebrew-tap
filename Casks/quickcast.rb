@@ -1,11 +1,11 @@
 cask "quickcast" do
-  version "1.0.0"
-  sha256 "5cd8ecae24e318266b61f67b75758f13ae72828e86c806e4e20415817c1b7d22"
+  version "1.2.0"
+  sha256 "9c25a35e1d4401042c10664f7706c84fbb30485ca95ee80e1c61c63dcbb01990"
 
-  url "https://github.com/smedikon/QuickCast_Mac/releases/download/v#{version}/QuickCast-#{version}-universal.dmg"
+  url "https://github.com/smedikon/QuickCast/releases/latest/download/QuickCast-#{version}-universal.dmg"
   name "QuickCast"
   desc "Local screen and camera recorder with built-in MP4 and GIF editor"
-  homepage "https://github.com/smedikon/QuickCast_Mac"
+  homepage "https://smedikon.github.io/QuickCast/"
 
   livecheck do
     url :url
